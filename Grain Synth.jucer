@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="GrIns1" name="Grain Synth" projectType="audioplug" version="1.0.2"
+              jucerFormatVersion="1" companyName="cw" bundleIdentifier="org.granularinstrument.vst3"
+              pluginName="Grain Synthesis Plugin" pluginDesc="Sample-based granular MIDI instrument"
+              pluginManufacturer="cw" pluginManufacturerCode="cw26" pluginFormats="buildVST3"
+              pluginCharacteristicsValue="pluginIsSynth,pluginWantsMidiIn"
+              pluginVST3Category="Instrument,Synth" cppLanguageStandard="20"
+              displaySplashScreen="0" reportAppUsage="0" addUsingNamespaceToJuceHeader="0">
+  <MAINGROUP id="main01" name="Grain Synth">
+    <GROUP id="src001" name="Source">
+      <FILE id="gi0001" name="PluginEditor.cpp" compile="1" resource="0"
+            file="Source/PluginEditor.cpp"/>
+      <FILE id="gi0002" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+      <FILE id="gi0003" name="PluginProcessor.cpp" compile="1" resource="0"
+            file="Source/PluginProcessor.cpp"/>
+      <FILE id="gi0004" name="PluginProcessor.h" compile="0" resource="0"
+            file="Source/PluginProcessor.h"/>
+      <GROUP id="gi0005" name="Engine">
+        <FILE id="gi0006" name="GranularSynthesiser.cpp" compile="1" resource="0"
+              file="Source/Engine/GranularSynthesiser.cpp"/>
+        <FILE id="gi0007" name="GranularSynthesiser.h" compile="0" resource="0"
+              file="Source/Engine/GranularSynthesiser.h"/>
+        <FILE id="gi0008" name="SampleAsset.cpp" compile="1" resource="0" file="Source/Engine/SampleAsset.cpp"/>
+        <FILE id="gi0009" name="SampleAsset.h" compile="0" resource="0" file="Source/Engine/SampleAsset.h"/>
+        <FILE id="gi0010" name="SampleStore.cpp" compile="1" resource="0" file="Source/Engine/SampleStore.cpp"/>
+        <FILE id="gi0011" name="SampleStore.h" compile="0" resource="0" file="Source/Engine/SampleStore.h"/>
+      </GROUP>
+      <GROUP id="gi0012" name="Parameters">
+        <FILE id="gi0013" name="Parameters.cpp" compile="1" resource="0" file="Source/Parameters/Parameters.cpp"/>
+        <FILE id="gi0014" name="Parameters.h" compile="0" resource="0" file="Source/Parameters/Parameters.h"/>
+      </GROUP>
+      <GROUP id="gi0015" name="State">
+        <FILE id="gi0016" name="PluginState.cpp" compile="1" resource="0" file="Source/State/PluginState.cpp"/>
+        <FILE id="gi0017" name="PluginState.h" compile="0" resource="0" file="Source/State/PluginState.h"/>
+      </GROUP>
+      <GROUP id="gi0018" name="UI">
+        <FILE id="gi0019" name="DustAnimationComponent.cpp" compile="1" resource="0"
+              file="Source/UI/DustAnimationComponent.cpp"/>
+        <FILE id="gi0020" name="DustAnimationComponent.h" compile="0" resource="0"
+              file="Source/UI/DustAnimationComponent.h"/>
+        <FILE id="gi0021" name="GrainControlPanel.cpp" compile="1" resource="0"
+              file="Source/UI/GrainControlPanel.cpp"/>
+        <FILE id="gi0022" name="GrainControlPanel.h" compile="0" resource="0"
+              file="Source/UI/GrainControlPanel.h"/>
+        <FILE id="gi0023" name="LookAndFeel.cpp" compile="1" resource="0" file="Source/UI/LookAndFeel.cpp"/>
+        <FILE id="gi0024" name="LookAndFeel.h" compile="0" resource="0" file="Source/UI/LookAndFeel.h"/>
+        <FILE id="gi0025" name="SampleHeaderComponent.cpp" compile="1" resource="0"
+              file="Source/UI/SampleHeaderComponent.cpp"/>
+        <FILE id="gi0026" name="SampleHeaderComponent.h" compile="0" resource="0"
+              file="Source/UI/SampleHeaderComponent.h"/>
+        <FILE id="gi0027" name="WaveformComponent.cpp" compile="1" resource="0"
+              file="Source/UI/WaveformComponent.cpp"/>
+        <FILE id="gi0028" name="WaveformComponent.h" compile="0" resource="0"
+              file="Source/UI/WaveformComponent.h"/>
+      </GROUP>
+    </GROUP>
+  </MAINGROUP>
+  <EXPORTFORMATS>
+    <XCODE_MAC targetFolder="Builds/MacOSX">
+      <CONFIGURATIONS>
+        <CONFIGURATION name="Debug" isDebug="1" macOSDeploymentTarget="12.0" targetName="Grain Synth"
+                       enablePluginBinaryCopyStep="1"/>
+        <CONFIGURATION name="Release" isDebug="0" macOSDeploymentTarget="12.0" targetName="Grain Synth"
+                       enablePluginBinaryCopyStep="1"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="JUCE/modules"/>
+      </MODULEPATHS>
+    </XCODE_MAC>
+  </EXPORTFORMATS>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="0"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_WEB_BROWSER="0" JUCE_USE_CURL="0" JUCE_VST3_CAN_REPLACE_VST2="0"/>
+</JUCERPROJECT>
