@@ -2,6 +2,12 @@
 
 Granular Instrument is a JUCE VST3 that plays one sample as overlapping Hann-windowed grains. Load a WAV or AIFF, drag the two lower waveform handles to set the region, then click or drag in the waveform to place the amber Position marker. Play MIDI notes from a DAW track or MIDI keyboard. Double-click a knob to reset it, or edit the value beneath it. The Base Key menu shows both the note name and MIDI number.
 
+
+## Outstanding To-Do
+- troubleshoot macox | windows compatibility
+- incorporate position based sequencer
+- incorporate musician feedback as necessary for additional tooling.
+
 ## Install the macOS build
 
 The supplied Release bundle targets Apple Silicon and macOS 12 or newer. Extract the VST3 archive and copy **Granular Instrument.vst3** into the per-user VST3 folder, `~/Library/Audio/Plug-Ins/VST3`, then rescan plug-ins in a native Apple Silicon VST3 host. The build uses a local ad hoc signature.
@@ -60,4 +66,4 @@ The encoded payload keeps the source file’s original format, byte order, and c
 
 ## Verification
 
-The Release bundle was built on Apple Silicon with Xcode, generated a VST3 instrument manifest, and passed macOS code-signature verification. Loading the final bundle and saving a project in a DAW remain unverified.
+The Release bundle was built on Apple Silicon with Xcode, generated a VST3 instrument manifest, and passed macOS code-signature verification. Loading the final bundle and saving a project in a DAW have been confirmed to be successful.
